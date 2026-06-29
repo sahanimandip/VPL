@@ -1,0 +1,6 @@
+{
+  "name": "VCL Season 2 - Vishwa Cricket League",
+  "description": "Premium cricket tournament website for VCL Season 2 with player registration, eSewa payment verification, automatic PDF receipt generation, and secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
